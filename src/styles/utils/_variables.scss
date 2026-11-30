@@ -1,81 +1,80 @@
-:root {
-  --color-accent: #F95858;
-  --color-accent-hover: #E44646;
-  --color-teal: #2CD5C4;
-  --color-text-dark: #3A3A3C;
-  --color-text: #666A6E;
-  --color-muted: #9AA0A6;
-  --color-bg-light: #F0F3F4;
-  --color-border: #E1E5E8;
-  --color-footer: #2A2A2D;
-  --color-overlay: rgba(30, 32, 36, 0.82);
-  --color-white: #FFFFFF;
+$breakpoints: (
+  md: 768px,
+  lg: 1280px,
+);
 
-  --color-social-rss: #F9A94B;
-  --color-social-facebook: #4C6DB5;
-  --color-social-twitter: #1DB7EA;
-  --color-social-dribbble: #EF7BAE;
-  --color-social-pinterest: #E94B4F;
+$colors: (
+  accent: #F95858,
+  accent-hover: #E44646,
+  "teal": #2CD5C4,
+  text-dark: #3A3A3C,
+  text: #666A6E,
+  muted: #9AA0A6,
+  bg-light: #F0F3F4,
+  border: #E1E5E8,
+  footer: #2A2A2D,
+  overlay: rgba(30, 32, 36, 0.82),
+  "white": #FFFFFF,
+  social-rss: #F9A94B,
+  social-facebook: #4C6DB5,
+  social-twitter: #1DB7EA,
+  social-dribbble: #EF7BAE,
+  social-pinterest: #E94B4F,
+  faded: #BEC4CA,
+  icon-slate: #5D6674,
+  icon-sky: #CADCE8,
+  icon-sky-bright: #9CC4E0,
+  icon-green: #7DC383,
+  icon-yellow: #F5C543,
+  icon-gray: #7E8892,
+  input-bg: #3A393E,
+  input-border: #4B4B50,
+  footer-text: #A3A5AA,
+  footer-muted: #7E8086,
+  footer-line: #3C3C40,
+  success-bg: #274046,
+  shadow: rgba(249, 88, 88, 0.45),
+);
 
-  --color-faded: #BEC4CA;
-  --color-icon-slate: #5D6674;
-  --color-icon-sky: #CADCE8;
-  --color-icon-sky-bright: #9CC4E0;
-  --color-icon-green: #7DC383;
-  --color-icon-yellow: #F5C543;
-  --color-icon-gray: #7E8892;
+$font-heading: "Oswald", sans-serif;
+$font-body: "Open Sans", sans-serif;
+$font-logo: "Dancing Script", cursive;
 
-  --color-input-bg: #3A393E;
-  --color-input-border: #4B4B50;
-  --color-footer-text: #A3A5AA;
-  --color-footer-muted: #7E8086;
-  --color-footer-line: #3C3C40;
-  --color-success-bg: #274046;
-  --color-shadow: rgba(249, 88, 88, 0.45);
+$tokens-base: (
+  font-size-hero: 26px,
+  font-size-cta: 22px,
+  font-size-section-title: 18px,
+  font-size-ui: 12px,
+  font-size-body: 14px,
+  line-height-body: 22px,
+  font-size-testimonial: 16px,
+  font-size-stat: 38px,
+  font-size-logo: 22px,
+  logo-mark-size: 34px,
+  section-gap: 56px,
+  container-padding: 20px,
+  container-max-width: 1100px,
+  header-height: 64px,
+);
 
-  --font-heading: "Oswald", sans-serif;
-  --font-body: "Open Sans", sans-serif;
-  --font-logo: "Dancing Script", cursive;
+$tokens-md: (
+  font-size-hero: 32px,
+  font-size-cta: 24px,
+  font-size-ui: 13px,
+  font-size-testimonial: 19px,
+  font-size-stat: 40px,
+  font-size-logo: 26px,
+  logo-mark-size: 40px,
+  section-gap: 72px,
+  container-padding: 40px,
+  header-height: 80px,
+);
 
-  --font-size-hero: 26px;
-  --font-size-cta: 22px;
-  --font-size-section-title: 18px;
-  --font-size-ui: 12px;
-  --font-size-body: 14px;
-  --line-height-body: 22px;
-  --font-size-testimonial: 16px;
-  --font-size-stat: 38px;
-  --font-size-logo: 22px;
-  --logo-mark-size: 34px;
-
-  --section-gap: 56px;
-  --container-padding: 20px;
-  --container-max-width: 1100px;
-  --header-height: 64px;
-}
-
-@media (min-width: 768px) {
-  :root {
-    --font-size-hero: 32px;
-    --font-size-cta: 24px;
-    --font-size-ui: 13px;
-    --font-size-testimonial: 19px;
-    --font-size-stat: 40px;
-    --font-size-logo: 26px;
-    --logo-mark-size: 40px;
-    --section-gap: 72px;
-    --container-padding: 40px;
-    --header-height: 80px;
-  }
-}
-
-@media (min-width: 1280px) {
-  :root {
-    --font-size-hero: 40px;
-    --font-size-cta: 28px;
-    --font-size-testimonial: 22px;
-    --font-size-stat: 48px;
-    --section-gap: 90px;
-    --container-padding: 90px;
-  }
-}
+$tokens-lg: (
+  font-size-hero: 40px,
+  font-size-cta: 28px,
+  font-size-testimonial: 22px,
+  font-size-stat: 48px,
+  section-gap: 90px,
+  container-padding: 90px,
+);
