@@ -1,0 +1,108 @@
+//- src/components/content.pug
+section.hero
+  .container
+    h1.hero-title We’re Keepsake, a digital &amp; branding agency
+    p.hero-text #{site.description}
+    .hero-actions
+      +btn('See our works', '#works', 'primary')
+      +btn('Get in touch', '#contact', 'secondary')
+
+section.section.works#works
+  .container
+    .works-filter
+      each cat, i in categories
+        input.visually-hidden(
+          type="radio"
+          name="work-category"
+          id=`filter-${cat.id}`
+          checked=(i === 0)
+        )
+
+      .works-header
+        h2.section-title Our awesome works
+        .filter-chips
+          each cat, i in categories
+            label.filter-chip(for=`filter-${cat.id}`) #{cat.label}
+
+      ul.works-grid
+        each work, i in works
+          li.work(data-category=work.category)
+            +work-card(work)
+
+      +btn('Load more works', null, 'secondary')(class="works-more")
+
+section.section.cta
+  .container
+    h2.cta-title Would you love to work with us?
+    +btn(null, '#contact', 'primary')(class="cta-button")
+      +icon('mail')
+      span Contact us
+
+section.section.services#about
+  .container
+    h2.section-title What do we do
+    p.section-intro We are a small team of designers and makers who help brands look their best online and offline.
+
+    ul.services-list
+      each service, i in services
+        li.service
+          span.service-icon-wrap
+            +icon(service.icon)
+          h3.service-title #{service.title}
+          p.service-text #{service.text}
+
+.section.stats
+  .container
+    ul.stats-list
+      each item, i in stats
+        li.stats-item
+          p.stats-number #{item.number}
+          p.stats-label #{item.label}
+
+section.section.clients
+  .container
+    h2.section-title Clients &amp; kind words
+    p.section-intro Some of the teams that trusted us with their brands.
+
+    ul.clients-list
+      each client, i in clients
+        li.client
+          span.client-logo(class=client.className) #{client.name}
+
+    .testimonial
+      span.testimonial-mark(aria-hidden="true") “
+      p.testimonial-text Keepsake turned a vague brief into a brand we are proud of. The team was fast, honest about trade-offs and obsessed with the details.
+      .testimonial-footer
+        .testimonial-author
+          span.testimonial-avatar OM
+          div
+            p.testimonial-name Olena Marchenko
+            p.testimonial-role Marketing Lead, Nordly
+        ul.slider-dots(aria-hidden="true")
+          li.slider-dot.slider-dot-active
+          li.slider-dot
+          li.slider-dot
+
+section.section.journal#journal
+  .container
+    h2.section-title From the journal
+    p.section-intro Notes on process, case studies and things that inspire us.
+
+    ul.journal-list
+      each post, i in journalPosts
+        li.journal-item
+          article.post
+            +picture({
+              name: post.image,
+              alt: post.alt,
+              width: 150,
+              height: 150,
+              lazy: true,
+              imgClass: 'post-image'
+            })
+            .post-body
+              p.post-meta #{post.date} / #{post.category}
+              h3.post-title #{post.title}
+              p.post-excerpt #{post.excerpt}
+              a.post-link(href=post.href) Read more
+                +icon('chevron-right')
