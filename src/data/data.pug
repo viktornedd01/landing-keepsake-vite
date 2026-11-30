@@ -1,0 +1,239 @@
+-
+    const site = {
+    brand: 'Keepsake',
+    brandMark: 'K',
+    title: 'Keepsake - design agency',
+    description: 'Specializing in web design, poster, motion video, based in London. We love to turn ideas into beautiful things.',
+    email: 'hello@keepsake.studio',
+    phone: '+44 20 7946 0000',
+    phoneHref: 'tel:+442079460000',
+    copyright: '© 2026 Keepsake. All rights reserved.',
+  };
+
+  const navItems = [
+    { label: 'Home', href: '#top', active: true },
+    { label: 'About us', href: '#about', active: false },
+    { label: 'Our works', href: '#works', active: false },
+    { label: 'Journal', href: '#journal', active: false },
+    { label: 'Contact', href: '#contact', active: false },
+  ];
+
+  const categories = [
+    { id: 'all', label: 'All' },
+    { id: 'branding', label: 'Branding' },
+    { id: 'identity', label: 'Identity' },
+    { id: 'print', label: 'Print' },
+    { id: 'web', label: 'Web' },
+    { id: 'motion', label: 'Motion' },
+  ];
+
+  const works = [
+    {
+      title: 'Clothes Tag',
+      category: 'branding',
+      categoryLabel: 'Branding',
+      image: 'clothes-tag',
+      alt: 'Mock-up tag on a turquoise background',
+      width: 714,
+      height: 564,
+      featured: true,
+      lazy: false,
+    },
+    {
+      title: 'Piecepaper',
+      category: 'identity',
+      categoryLabel: 'Identity',
+      image: 'piecepaper',
+      alt: 'Piecepaper wordmark on a light grey background',
+      width: 714,
+      height: 564,
+      featured: false,
+      lazy: false,
+    },
+    {
+      title: 'CD Cover',
+      category: 'motion',
+      categoryLabel: 'Motion',
+      image: 'cd-cover',
+      alt: 'CD disc coming out of a dark sleeve',
+      width: 714,
+      height: 564,
+      featured: false,
+      lazy: false,
+    },
+    {
+      title: 'Vol. 16',
+      category: 'print',
+      categoryLabel: 'Print',
+      image: 'vol-16',
+      alt: 'Craft paper envelope with a Vol. 16 label',
+      width: 714,
+      height: 564,
+      featured: false,
+      lazy: true,
+    },
+    {
+      title: 'Profile UI',
+      category: 'web',
+      categoryLabel: 'Web',
+      image: 'profile-ui',
+      alt: 'Dark profile card interface',
+      width: 714,
+      height: 564,
+      featured: false,
+      lazy: true,
+    },
+    {
+      title: 'Pink Paper',
+      category: 'print',
+      categoryLabel: 'Print',
+      image: 'pink-paper',
+      alt: 'White paper sheets on a salmon background',
+      width: 714,
+      height: 564,
+      featured: false,
+      lazy: true,
+    },
+    {
+      title: 'WallSt',
+      category: 'identity',
+      categoryLabel: 'Identity',
+      image: 'wallst',
+      alt: 'WallSt wordmark with a turquoise triangle',
+      width: 714,
+      height: 564,
+      featured: false,
+      lazy: true,
+    },
+    {
+      title: 'John Doe',
+      category: 'branding',
+      categoryLabel: 'Branding',
+      image: 'john-doe',
+      alt: 'John Doe design studio business card',
+      width: 714,
+      height: 564,
+      featured: false,
+      lazy: true,
+    },
+    {
+      title: 'Seal Fabric',
+      category: 'branding',
+      categoryLabel: 'Branding',
+      image: 'seal-fabric',
+      alt: 'Seal Fabric stamp on a dark blue background',
+      width: 714,
+      height: 564,
+      featured: false,
+      lazy: true,
+    },
+  ];
+
+  const services = [
+    {
+      icon: 'web',
+      title: 'Web design',
+      text: 'Responsive sites and product interfaces that look sharp on every screen.',
+    },
+    {
+      icon: 'motion',
+      title: 'Motion video',
+      text: 'Explainers, logo animations and social clips that bring brands to life.',
+    },
+    {
+      icon: 'print',
+      title: 'Print design',
+      text: 'Posters, packaging and stationery prepared to be printed right.',
+    },
+    {
+      icon: 'illustration',
+      title: 'Illustration',
+      text: 'Custom illustrations and icon sets in a style that is yours alone.',
+    },
+  ];
+
+  const stats = [
+    { number: '120+', label: 'Projects done' },
+    { number: '8', label: 'Years in craft' },
+    { number: '64', label: 'Happy clients' },
+    { number: '15', label: 'Design awards' },
+  ];
+
+  const clients = [
+    { name: 'Nordly', className: 'client-logo-nordly' },
+    { name: 'Halcyon', className: 'client-logo-halcyon' },
+    { name: 'Arco', className: 'client-logo-arco' },
+    { name: 'pinewood', className: 'client-logo-pinewood' },
+    { name: 'Vela', className: 'client-logo-vela' },
+    { name: 'ostra', className: 'client-logo-ostra' },
+  ];
+
+  const journalPosts = [
+    {
+      date: 'Oct 13, 2026',
+      category: 'Identity',
+      image: 'journal-brown',
+      alt: '',
+      title: 'Sollicitudin tortor inceptos',
+      excerpt: 'Maecenas faucibus mollis interdum. Cum sociis natoque penatibus et magnis dis parturient montes.',
+      href: '#journal',
+    },
+    {
+      date: 'Oct 23, 2026',
+      category: 'Branding',
+      image: 'journal-slate',
+      alt: '',
+      title: 'Amet inceptos fringilla fusce',
+      excerpt: 'Maecenas faucibus mollis interdum. Cum sociis natoque penatibus et magnis dis parturient montes.',
+      href: '#journal',
+    },
+    {
+      date: 'Sep 19, 2026',
+      category: 'Identity',
+      image: 'journal-blue',
+      alt: '',
+      title: 'Cursus malesuada justo',
+      excerpt: 'Maecenas faucibus mollis interdum. Cum sociis natoque penatibus et magnis dis parturient montes.',
+      href: '#journal',
+    },
+    {
+      date: 'Sep 27, 2026',
+      category: 'Branding',
+      image: 'journal-charcoal',
+      alt: '',
+      title: 'Ornare cursus bibendum purus',
+      excerpt: 'Maecenas faucibus mollis interdum. Cum sociis natoque penatibus et magnis dis parturient montes.',
+      href: '#journal',
+    },
+  ];
+
+  const footerColumns = [
+    {
+      heading: 'Studio',
+      links: [
+        { label: 'About us', href: '#about' },
+        { label: 'Our works', href: '#works' },
+        { label: 'Journal', href: '#journal' },
+        { label: 'Careers', href: '#contact' },
+        { label: 'Contact', href: '#contact' },
+      ],
+    },
+    {
+      heading: 'Services',
+      links: [
+        { label: 'Web design', href: '#about' },
+        { label: 'Motion video', href: '#about' },
+        { label: 'Print design', href: '#about' },
+        { label: 'Illustration', href: '#about' },
+        { label: 'Brand strategy', href: '#about' },
+      ],
+    },
+  ];
+
+  const socials = [
+    { name: 'RSS', short: 'rss', className: 'social-link-rss', href: '#' },
+    { name: 'Facebook', short: 'f', className: 'social-link-facebook', href: '#' },
+    { name: 'Twitter', short: 'tw', className: 'social-link-twitter', href: '#' },
+    { name: 'Dribbble', short: 'dr', className: 'social-link-dribbble', href: '#' },
+    { name: 'Pinterest', short: 'p', className: 'social-link-pinterest', href: '#' },
+  ];
