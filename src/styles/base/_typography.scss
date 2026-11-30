@@ -1,16 +1,31 @@
-*, html, body {
-  font-family: "Montserrat", sans-serif;
+.button,
+.nav-link,
+.nav-contacts-label,
+.hero-title,
+.cta-title,
+.section-title,
+.filter-chip,
+.work-title,
+.service-title,
+.stats-number,
+.stats-label,
+.testimonial-avatar,
+.testimonial-name,
+.post-meta,
+.post-title,
+.post-link,
+.footer-heading {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
-a {
-  cursor: pointer;
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
+.nav-link,
+.hero-title,
+.cta-title,
+.section-title,
+.service-title,
+.stats-number,
+.testimonial-name,
+.post-title {
+  color: var(--color-text-dark);
 }

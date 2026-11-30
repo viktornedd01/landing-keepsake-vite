@@ -1,40 +1,81 @@
-$color-primary-darker: #2d2d2d;
-$color-primary-dark: #7c7575;
-$color-primary: #999;
-$color-primary-light: #e6e6e6;
-$color-primary-lighter: #fafafa;
-
-$text-color: #333;
-$font-main: 'Inter', system-ui, sans-serif;
-
-$grid-breakpoints: (
-        xs: 0,
-        sm: 544px,
-        md: 768px,
-        lg: 992px,
-        xl: 1200px,
-        xxl: 1600px
-);
-
-$grid-columns: 12;
-$grid-fluid: false;
-$grid-gutter-widths: (
-        down sm: 40px,
-        up md: 30px,
-);
-
-$container-max-widths: (
-        sm: 540px,
-        md: 720px,
-        lg: 960px,
-        xl: 1140px
-);
-
-$border-radius: 5px;
-
 :root {
-  --font-main: #{$font-main};
-  --color-primary: #{$color-primary};
-  --color-secondary: #{$color-primary-light};
-  --text-color: #{$text-color};
+  --color-accent: #F95858;
+  --color-accent-hover: #E44646;
+  --color-teal: #2CD5C4;
+  --color-text-dark: #3A3A3C;
+  --color-text: #666A6E;
+  --color-muted: #9AA0A6;
+  --color-bg-light: #F0F3F4;
+  --color-border: #E1E5E8;
+  --color-footer: #2A2A2D;
+  --color-overlay: rgba(30, 32, 36, 0.82);
+  --color-white: #FFFFFF;
+
+  --color-social-rss: #F9A94B;
+  --color-social-facebook: #4C6DB5;
+  --color-social-twitter: #1DB7EA;
+  --color-social-dribbble: #EF7BAE;
+  --color-social-pinterest: #E94B4F;
+
+  --color-faded: #BEC4CA;
+  --color-icon-slate: #5D6674;
+  --color-icon-sky: #CADCE8;
+  --color-icon-sky-bright: #9CC4E0;
+  --color-icon-green: #7DC383;
+  --color-icon-yellow: #F5C543;
+  --color-icon-gray: #7E8892;
+
+  --color-input-bg: #3A393E;
+  --color-input-border: #4B4B50;
+  --color-footer-text: #A3A5AA;
+  --color-footer-muted: #7E8086;
+  --color-footer-line: #3C3C40;
+  --color-success-bg: #274046;
+  --color-shadow: rgba(249, 88, 88, 0.45);
+
+  --font-heading: "Oswald", sans-serif;
+  --font-body: "Open Sans", sans-serif;
+  --font-logo: "Dancing Script", cursive;
+
+  --font-size-hero: 26px;
+  --font-size-cta: 22px;
+  --font-size-section-title: 18px;
+  --font-size-ui: 12px;
+  --font-size-body: 14px;
+  --line-height-body: 22px;
+  --font-size-testimonial: 16px;
+  --font-size-stat: 38px;
+  --font-size-logo: 22px;
+  --logo-mark-size: 34px;
+
+  --section-gap: 56px;
+  --container-padding: 20px;
+  --container-max-width: 1100px;
+  --header-height: 64px;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --font-size-hero: 32px;
+    --font-size-cta: 24px;
+    --font-size-ui: 13px;
+    --font-size-testimonial: 19px;
+    --font-size-stat: 40px;
+    --font-size-logo: 26px;
+    --logo-mark-size: 40px;
+    --section-gap: 72px;
+    --container-padding: 40px;
+    --header-height: 80px;
+  }
+}
+
+@media (min-width: 1280px) {
+  :root {
+    --font-size-hero: 40px;
+    --font-size-cta: 28px;
+    --font-size-testimonial: 22px;
+    --font-size-stat: 48px;
+    --section-gap: 90px;
+    --container-padding: 90px;
+  }
 }
