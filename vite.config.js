@@ -3,6 +3,7 @@ import pug from '@vituum/vite-plugin-pug';
 import path from 'path';
 
 export default {
+  base: process.env.GITHUB_ACTIONS ? '/landing-keepsake-vite/' : '/',
   plugins: [
     vituum({
       imports: {
