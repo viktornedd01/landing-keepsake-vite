@@ -1,34 +1,33 @@
 //- src/components/footer.pug
-footer.site-footer#contact
+footer#contact.site-footer
   .container
     .footer-top
       nav.footer-nav
         each col, i in footerColumns
           .footer-column
-            h2.footer-heading #{col.heading}
+            h2.footer-heading #{ col.heading }
             ul.footer-links
               each link, j in col.links
                 li
-                  a.footer-link(href=link.href) #{link.label}
+                  a.footer-link(href=link.href) #{ link.label }
 
-      .newsletter#newsletter
+      #newsletter.newsletter
         h2.footer-heading Newsletter
         p.newsletter-text Fresh case studies and design notes, once a month.
 
-        form.newsletter-form(action="#newsletter")
-          label.visually-hidden(for="newsletter-email") Email address
-          input.newsletter-input(
-            type="email"
-            id="newsletter-email"
-            name="email"
-            placeholder="Your email address"
-            required
-            aria-describedby="newsletter-error"
+        form.newsletter-form(action='#newsletter')
+          label.visually-hidden(for='newsletter-email') Email address
+          input#newsletter-email.newsletter-input(
+            type='email',
+            name='email',
+            placeholder='Your email address',
+            required,
+            aria-describedby='newsletter-error'
           )
-          +btn('Subscribe', null, 'primary')(type="submit" class="newsletter-button")
-          p.newsletter-error#newsletter-error Please enter a valid email address.
+          +btn('Subscribe', null, 'primary').newsletter-button(type='submit')
+          p#newsletter-error.newsletter-error Please enter a valid email address.
           label.newsletter-consent
-            input.newsletter-checkbox(type="checkbox" name="consent" required)
+            input.newsletter-checkbox(type='checkbox', name='consent', required)
             span I agree to the privacy policy
 
         .newsletter-success
@@ -39,15 +38,11 @@ footer.site-footer#contact
           p.newsletter-note One email a month. No spam, unsubscribe anytime.
 
     .footer-bottom
-      p.footer-copyright #{site.copyright}
+      p.footer-copyright #{ site.copyright }
       ul.social-list
         each social, i in socials
           li
-            a.social-link(
-              class=social.className
-              href=social.href
-              aria-label=social.name
-            ) #{social.short}
+            a.social-link(class=social.className, href=social.href, aria-label=social.name) #{ social.short }
 
-a.back-to-top(href="#top" aria-label="Back to top")
+a.back-to-top(href='#top', aria-label='Back to top')
   +icon('arrow-up')

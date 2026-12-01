@@ -1,15 +1,15 @@
 mixin work-card(work)
-  a.work-link(href="#works")
+  a.work-link(href='#works')
     +picture({
       name: work.image,
       alt: work.alt,
       width: work.width,
       height: work.height,
       lazy: work.lazy,
-      imgClass: 'work-image'
+      imgClass: 'work-image',
     })
     span.work-overlay
       span.work-plus
         +icon('plus')
-      span.work-title #{work.title}
-      span.work-category #{work.categoryLabel || work.category}
+      span.work-title #{ work.title }
+      span.work-category #{ work.categoryLabel || work.category }

@@ -1,13 +1,13 @@
-mixin btn(text, href, variant='primary')
+mixin btn(text, href, variant = 'primary')
   if href
-    a.button(class=`button-${variant}` href=href)&attributes(attributes)
+    a.button(class=`button-${variant}`, href=href)&attributes(attributes)
       if block
         block
       else
-        | #{text}
+        | #{ text }
   else
-    button.button(class=`button-${variant}` type="button")&attributes(attributes)
+    button.button(class=`button-${variant}`, type='button')&attributes(attributes)
       if block
         block
       else
-        | #{text}
+        | #{ text }

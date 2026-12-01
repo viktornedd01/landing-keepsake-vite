@@ -2,44 +2,41 @@ $breakpoints: (
   md: 768px,
   lg: 1280px,
 );
-
 $colors: (
-  accent: #F95858,
-  accent-hover: #E44646,
-  "teal": #2CD5C4,
-  text-dark: #3A3A3C,
-  text: #666A6E,
-  muted: #9AA0A6,
-  bg-light: #F0F3F4,
-  border: #E1E5E8,
-  footer: #2A2A2D,
-  overlay: rgba(30, 32, 36, 0.82),
-  "white": #FFFFFF,
-  social-rss: #F9A94B,
-  social-facebook: #4C6DB5,
-  social-twitter: #1DB7EA,
-  social-dribbble: #EF7BAE,
-  social-pinterest: #E94B4F,
-  faded: #BEC4CA,
-  icon-slate: #5D6674,
-  icon-sky: #CADCE8,
-  icon-sky-bright: #9CC4E0,
-  icon-green: #7DC383,
-  icon-yellow: #F5C543,
-  icon-gray: #7E8892,
-  input-bg: #3A393E,
-  input-border: #4B4B50,
-  footer-text: #A3A5AA,
-  footer-muted: #7E8086,
-  footer-line: #3C3C40,
+  accent: #f95858,
+  accent-hover: #e44646,
+  'teal': #2cd5c4,
+  text-dark: #3a3a3c,
+  text: #666a6e,
+  muted: #9aa0a6,
+  bg-light: #f0f3f4,
+  border: #e1e5e8,
+  footer: #2a2a2d,
+  overlay: rgb(30 32 36 / 82%),
+  'white': #fff,
+  social-rss: #f9a94b,
+  social-facebook: #4c6db5,
+  social-twitter: #1db7ea,
+  social-dribbble: #ef7bae,
+  social-pinterest: #e94b4f,
+  faded: #bec4ca,
+  icon-slate: #5d6674,
+  icon-sky: #cadce8,
+  icon-sky-bright: #9cc4e0,
+  icon-green: #7dc383,
+  icon-yellow: #f5c543,
+  icon-gray: #7e8892,
+  input-bg: #3a393e,
+  input-border: #4b4b50,
+  footer-text: #a3a5aa,
+  footer-muted: #7e8086,
+  footer-line: #3c3c40,
   success-bg: #274046,
-  shadow: rgba(249, 88, 88, 0.45),
+  shadow: rgb(249 88 88 / 45%),
 );
-
-$font-heading: "Oswald", sans-serif;
-$font-body: "Open Sans", sans-serif;
-$font-logo: "Dancing Script", cursive;
-
+$font-heading: 'Oswald', sans-serif;
+$font-body: 'Open Sans', sans-serif;
+$font-logo: 'Dancing Script', cursive;
 $tokens-base: (
   font-size-hero: 26px,
   font-size-cta: 22px,
@@ -56,7 +53,6 @@ $tokens-base: (
   container-max-width: 1100px,
   header-height: 64px,
 );
-
 $tokens-md: (
   font-size-hero: 32px,
   font-size-cta: 24px,
@@ -69,7 +65,6 @@ $tokens-md: (
   container-padding: 40px,
   header-height: 80px,
 );
-
 $tokens-lg: (
   font-size-hero: 40px,
   font-size-cta: 28px,
